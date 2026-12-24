@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite YAND-Lean and the YAND preprint listed below."
+title: "YAND-Lean: Formal Verification of Yau's Affine Normal Descent"
+type: software
+version: 1.0.0
+date-released: 2026-12-24
+license: Apache-2.0
+repository-code: "https://github.com/niuyishuai/YAND-Lean"
+url: "https://github.com/niuyishuai/YAND-Lean"
+authors:
+  - family-names: Niu
+    given-names: Yi-Shuai
+  - family-names: Sheshmani
+    given-names: Artan
+  - family-names: Yau
+    given-names: Shing-Tung
+abstract: >-
+  Lean 4 formalization of the geometry, line searches, convergence rates and
+  affine covariance of Yau's Affine Normal Descent.
+references:
+  - type: article
+    title: "Yau's Affine Normal Descent: Algorithmic Framework and Convergence Analysis"
+    authors:
+      - family-names: Niu
+        given-names: Yi-Shuai
+      - family-names: Sheshmani
+        given-names: Artan
+      - family-names: Yau
+        given-names: Shing-Tung
+    year: 2026
+    doi: "10.48550/arXiv.2603.28448"
+    url: "https://arxiv.org/abs/2603.28448"

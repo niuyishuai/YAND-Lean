@@ -1,0 +1,9 @@
+YAND-Lean
+Copyright 2026 Yi-Shuai Niu, Artan Sheshmani, and Shing-Tung Yau.
+
+The original YAND-Lean software and documentation are licensed under the
+Apache License, Version 2.0. Existing third-party notices remain applicable.
+
+This distribution contains adaptations from DifferentialGeometry.
+See THIRD_PARTY.md, the preserved source headers, and LICENSES/ for attribution,
+source commits, licenses, and the applicable DifferentialGeometry attribution.

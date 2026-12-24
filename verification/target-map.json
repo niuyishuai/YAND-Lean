@@ -1,0 +1,612 @@
+[
+  {
+    "number": "2.2",
+    "field": "theory_2_2",
+    "type": "SliceCentroidClaim",
+    "proof": "sliceCentroid_consistency",
+    "module": "SliceCentroid",
+    "intros": "",
+    "kind": "Theorem",
+    "title": "Consistency of slice-centroid and analytical affine normal under convexity",
+    "locations": {
+      "target": "YAND/Statement.lean#L46",
+      "proof": "YAND/Paper/SliceCentroid.lean#L72",
+      "check": "checks/Complete.lean#L10",
+      "claim": "YAND/Paper/SliceCentroidClaims.lean#L8"
+    }
+  },
+  {
+    "number": "2.3",
+    "field": "theory_2_3",
+    "type": "SphereFourthMomentClaim",
+    "proof": "sphere_fourthMoment",
+    "module": "SphereMoments",
+    "intros": "",
+    "kind": "Lemma",
+    "title": "Fourth-moment tensor on the sphere",
+    "locations": {
+      "target": "YAND/Statement.lean#L48",
+      "proof": "YAND/Paper/SphereMoments.lean#L6",
+      "check": "checks/Complete.lean#L15",
+      "claim": "YAND/Paper/SphereMomentClaims.lean#L9"
+    }
+  },
+  {
+    "number": "3.1",
+    "field": "theory_3_1",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    QuadraticAffineNormalClaim ι E",
+    "proof": "quadratic_affine_normal ι E",
+    "module": "Quadratic",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Affine normal coincides with the Newton direction on strictly convex quadratics",
+    "locations": {
+      "target": "YAND/Statement.lean#L50",
+      "proof": "YAND/Paper/Quadratic.lean#L6",
+      "check": "checks/Complete.lean#L20",
+      "claim": "YAND/Paper/QuadraticClaims.lean#L9"
+    }
+  },
+  {
+    "number": "3.2",
+    "field": "theory_3_2",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    QuadraticExactStepClaim ι E",
+    "proof": "quadratic_exact_step ι E",
+    "module": "Quadratic",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Corollary",
+    "title": "One-step convergence with exact line search",
+    "locations": {
+      "target": "YAND/Statement.lean#L54",
+      "proof": "YAND/Paper/Quadratic.lean#L19",
+      "check": "checks/Complete.lean#L27",
+      "claim": "YAND/Paper/QuadraticClaims.lean#L22"
+    }
+  },
+  {
+    "number": "4.1",
+    "field": "theory_4_1",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    AffineNormalDescentClaim ι E",
+    "proof": "affine_normal_descent ι E",
+    "module": "DescentTheorems",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Descent orientation of the affine normal",
+    "locations": {
+      "target": "YAND/Statement.lean#L58",
+      "proof": "YAND/Paper/DescentTheorems.lean#L6",
+      "check": "checks/Complete.lean#L34",
+      "claim": "YAND/Paper/DescentClaims.lean#L8"
+    }
+  },
+  {
+    "number": "7.3",
+    "field": "theory_7_3",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    AngleClaim E",
+    "proof": "angle_bound E",
+    "module": "Wolfe",
+    "intros": "E _ _",
+    "kind": "Lemma",
+    "title": "Angle bound",
+    "locations": {
+      "target": "YAND/Statement.lean#L62",
+      "proof": "YAND/Paper/Wolfe.lean#L8",
+      "check": "checks/Complete.lean#L41",
+      "claim": "YAND/Paper/WolfeClaims.lean#L15"
+    }
+  },
+  {
+    "number": "7.4",
+    "field": "theory_7_4",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    ArmijoLemmaClaim E",
+    "proof": "armijo_lemma E",
+    "module": "Armijo",
+    "intros": "E _ _",
+    "kind": "Lemma",
+    "title": "Armijo step lower bound and one-step decrease",
+    "locations": {
+      "target": "YAND/Statement.lean#L65",
+      "proof": "YAND/Paper/Armijo.lean#L9",
+      "check": "checks/Complete.lean#L47",
+      "claim": "YAND/Paper/Claims.lean#L16"
+    }
+  },
+  {
+    "number": "7.5",
+    "field": "theory_7_5",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    ArmijoGlobalClaim E",
+    "proof": "armijo_global E",
+    "module": "GlobalArmijo",
+    "intros": "E _ _ _",
+    "kind": "Theorem",
+    "title": "Global convergence under Armijo backtracking",
+    "locations": {
+      "target": "YAND/Statement.lean#L68",
+      "proof": "YAND/Paper/GlobalArmijo.lean#L6",
+      "check": "checks/Complete.lean#L53",
+      "claim": "YAND/Paper/GlobalClaims.lean#L17"
+    }
+  },
+  {
+    "number": "7.6",
+    "field": "theory_7_6",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    ArmijoStrongConvexClaim E",
+    "proof": "armijo_strong_convex E",
+    "module": "StrongConvex",
+    "intros": "E _ _ _",
+    "kind": "Theorem",
+    "title": "Global linear convergence with Armijo backtracking under strong convexity",
+    "locations": {
+      "target": "YAND/Statement.lean#L71",
+      "proof": "YAND/Paper/StrongConvex.lean#L8",
+      "check": "checks/Complete.lean#L59",
+      "claim": "YAND/Paper/StrongClaims.lean#L12"
+    }
+  },
+  {
+    "number": "7.8",
+    "field": "theory_7_8",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    ArmijoPLRateClaim E",
+    "proof": "armijo_pl_rate E",
+    "module": "PL",
+    "intros": "E _ _",
+    "kind": "Corollary",
+    "title": "Linear convergence with Armijo backtracking under the PL condition",
+    "locations": {
+      "target": "YAND/Statement.lean#L74",
+      "proof": "YAND/Paper/PL.lean#L6",
+      "check": "checks/Complete.lean#L65",
+      "claim": "YAND/Paper/GlobalClaims.lean#L46"
+    }
+  },
+  {
+    "number": "7.9",
+    "field": "theory_7_9",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    StrongWolfeGlobalClaim E",
+    "proof": "strongWolfe_global E",
+    "module": "Wolfe",
+    "intros": "E _ _",
+    "kind": "Theorem",
+    "title": "Gradient convergence under strong Wolfe",
+    "locations": {
+      "target": "YAND/Statement.lean#L77",
+      "proof": "YAND/Paper/Wolfe.lean#L15",
+      "check": "checks/Complete.lean#L71",
+      "claim": "YAND/Paper/WolfeClaims.lean#L25"
+    }
+  },
+  {
+    "number": "7.11",
+    "field": "theory_7_11",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    ExactDecreaseClaim E",
+    "proof": "exact_decrease E",
+    "module": "ExactSearch",
+    "intros": "E _ _",
+    "kind": "Lemma",
+    "title": "One-step decrease under exact line search",
+    "locations": {
+      "target": "YAND/Statement.lean#L80",
+      "proof": "YAND/Paper/ExactSearch.lean#L7",
+      "check": "checks/Complete.lean#L77",
+      "claim": "YAND/Paper/ExactClaims.lean#L8"
+    }
+  },
+  {
+    "number": "7.12",
+    "field": "theory_7_12",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    ExactPLRateClaim E",
+    "proof": "exact_pl_rate E",
+    "module": "ExactSearch",
+    "intros": "E _ _",
+    "kind": "Theorem",
+    "title": "Linear rate under PL and exact line search",
+    "locations": {
+      "target": "YAND/Statement.lean#L83",
+      "proof": "YAND/Paper/ExactSearch.lean#L16",
+      "check": "checks/Complete.lean#L83",
+      "claim": "YAND/Paper/ExactClaims.lean#L15"
+    }
+  },
+  {
+    "number": "7.13",
+    "field": "theory_7_13",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    ExactComparisonClaim E",
+    "proof": "exact_comparison E",
+    "module": "ExactSearch",
+    "intros": "E _ _",
+    "kind": "Theorem",
+    "title": "Linear rate under PL and benefit of exact line search",
+    "locations": {
+      "target": "YAND/Statement.lean#L86",
+      "proof": "YAND/Paper/ExactSearch.lean#L35",
+      "check": "checks/Complete.lean#L89",
+      "claim": "YAND/Paper/ExactClaims.lean#L32"
+    }
+  },
+  {
+    "number": "7.15",
+    "field": "theory_7_15",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    ScaledNewtonCoincidenceClaim ι E",
+    "proof": "scaled_newton_coincidence ι E",
+    "module": "LocalNewton",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Lemma",
+    "title": "First-order coincidence after local scaling",
+    "locations": {
+      "target": "YAND/Statement.lean#L89",
+      "proof": "YAND/Paper/LocalNewton.lean#L7",
+      "check": "checks/Complete.lean#L95",
+      "claim": "YAND/Paper/LocalNewtonClaims.lean#L10"
+    }
+  },
+  {
+    "number": "7.16",
+    "field": "theory_7_16",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    LocalQuadraticIterationClaim ι E",
+    "proof": "local_quadratic_iteration ι E",
+    "module": "LocalIteration",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Local quadratic convergence with the scaled direction",
+    "locations": {
+      "target": "YAND/Statement.lean#L93",
+      "proof": "YAND/Paper/LocalIteration.lean#L6",
+      "check": "checks/Complete.lean#L102",
+      "claim": "YAND/Paper/LocalIterationClaims.lean#L9"
+    }
+  },
+  {
+    "number": "7.19",
+    "field": "theory_7_19",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    HybridArmijoClaim ι E",
+    "proof": "hybrid_armijo ι E",
+    "module": "Hybrid",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "A global-to-local Armijo policy",
+    "locations": {
+      "target": "YAND/Statement.lean#L97",
+      "proof": "YAND/Paper/Hybrid.lean#L10",
+      "check": "checks/Complete.lean#L109",
+      "claim": "YAND/Paper/HybridClaims.lean#L12"
+    }
+  },
+  {
+    "number": "9.1",
+    "field": "theory_9_1",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E]\n    [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E], GeometricCorrespondencesClaim E",
+    "proof": "geometric_correspondences E",
+    "module": "GeometricCorrespondences",
+    "intros": "E _ _ _ _ _",
+    "kind": "Lemma",
+    "title": "Geometric correspondences under an affine change of variables",
+    "locations": {
+      "target": "YAND/Statement.lean#L101",
+      "proof": "YAND/Paper/GeometricCorrespondences.lean#L8",
+      "check": "checks/Complete.lean#L116",
+      "claim": "YAND/Paper/GeometricCorrespondencesClaim.lean#L10"
+    }
+  },
+  {
+    "number": "9.2",
+    "field": "theory_9_2",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    DirectionCovarianceClaim ι E",
+    "proof": "direction_covariance ι E",
+    "module": "DirectionCovariance",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Lemma",
+    "title": "Affine-normal covariance under unimodular transforms",
+    "locations": {
+      "target": "YAND/Statement.lean#L104",
+      "proof": "YAND/Paper/DirectionCovariance.lean#L7",
+      "check": "checks/Complete.lean#L122",
+      "claim": "YAND/Paper/DirectionCovarianceClaims.lean#L11"
+    }
+  },
+  {
+    "number": "9.4",
+    "field": "theory_9_4",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    IsotropicDirectionClaim ι E",
+    "proof": "isotropic_direction ι E",
+    "module": "DirectionCovariance",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Corollary",
+    "title": "Isotropic scaling covariance of the affine-normal direction",
+    "locations": {
+      "target": "YAND/Statement.lean#L108",
+      "proof": "YAND/Paper/DirectionCovariance.lean#L13",
+      "check": "checks/Complete.lean#L129",
+      "claim": "YAND/Paper/DirectionCovarianceClaims.lean#L26"
+    }
+  },
+  {
+    "number": "9.5",
+    "field": "theory_9_5",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    ∀ (f : E → ℝ) (x d : E) (a scale : ℝ), d ≠ 0 → 0 < scale →\n    ((0 < a ∧ ∀ b : ℝ, 0 < b → f (x + a • d) ≤ f (x + b • d)) ↔\n      (0 < a / scale ∧ ∀ b : ℝ, 0 < b →\n        f (x + (a / scale) • (scale • d)) ≤ f (x + b • (scale • d)))) ∧\n      x + (a / scale) • (scale • d) = x + a • d",
+    "proof": "exact_rescaling f x d a scale hd hs",
+    "module": "Rescaling",
+    "intros": "E _ _ f x d a scale hd hs",
+    "kind": "Lemma",
+    "title": "Exact line search absorbs positive rescaling",
+    "locations": {
+      "target": "YAND/Statement.lean#L112",
+      "proof": "YAND/Paper/Rescaling.lean#L8",
+      "check": "checks/Complete.lean#L136",
+      "claim": "YAND/Statement.lean#L112",
+      "argmin": "YAND/Paper/Rescaling.lean#L18",
+      "argmin_check": "checks/Exact.lean#L89"
+    }
+  },
+  {
+    "number": "9.6",
+    "field": "theory_9_6",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    AffineExactRunClaim ι E",
+    "proof": "affine_exactRun ι E",
+    "module": "ScalarRuns",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Affine-scaling equivalence under exact line search",
+    "locations": {
+      "target": "YAND/Statement.lean#L119",
+      "proof": "YAND/Paper/ScalarRuns.lean#L6",
+      "check": "checks/Complete.lean#L146",
+      "claim": "YAND/Paper/ScalarRunClaims.lean#L10"
+    }
+  },
+  {
+    "number": "9.8",
+    "field": "theory_9_8",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    AffineArmijoClaim ι E",
+    "proof": "affine_armijo ι E",
+    "module": "AffineSearch",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Armijo acceptance and compatible backtracking",
+    "locations": {
+      "target": "YAND/Statement.lean#L123",
+      "proof": "YAND/Paper/AffineSearch.lean#L9",
+      "check": "checks/Complete.lean#L153",
+      "claim": "YAND/Paper/AffineSearchClaims.lean#L12"
+    }
+  },
+  {
+    "number": "9.9",
+    "field": "theory_9_9",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    AffineStrongWolfeClaim ι E",
+    "proof": "affine_strongWolfe ι E",
+    "module": "AffineSearch",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Strong-Wolfe acceptance under affine scaling",
+    "locations": {
+      "target": "YAND/Statement.lean#L127",
+      "proof": "YAND/Paper/AffineSearch.lean#L22",
+      "check": "checks/Complete.lean#L160",
+      "claim": "YAND/Paper/AffineSearchClaims.lean#L37"
+    }
+  },
+  {
+    "number": "9.11",
+    "field": "theory_9_11",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] (S : Type uS),\n    ScalarProcedureCovarianceClaim ι E S",
+    "proof": "scalarProcedure_covariance ι E S",
+    "module": "ScalarRuns",
+    "intros": "ι E _ _ _ _ _ S",
+    "kind": "Theorem",
+    "title": "Affine equivalence of scalar line-search procedures",
+    "locations": {
+      "target": "YAND/Statement.lean#L131",
+      "proof": "YAND/Paper/ScalarRuns.lean#L13",
+      "check": "checks/Complete.lean#L167",
+      "claim": "YAND/Paper/ScalarRunClaims.lean#L29"
+    }
+  },
+  {
+    "number": "9.13",
+    "field": "theory_9_13",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [Nontrivial E],\n    CoordinateRateTransferClaim E",
+    "proof": "coordinate_rate_transfer E",
+    "module": "Coordinates",
+    "intros": "E _ _ _ _",
+    "kind": "Corollary",
+    "title": "Rate transfer for corresponding sequences",
+    "locations": {
+      "target": "YAND/Statement.lean#L135",
+      "proof": "YAND/Paper/Coordinates.lean#L10",
+      "check": "checks/Complete.lean#L174",
+      "claim": "YAND/Paper/CoordinateClaims.lean#L12"
+    }
+  },
+  {
+    "number": "9.14",
+    "field": "theory_9_14",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [NormedSpace ℝ E],\n    FunctionComplexityTransferClaim E",
+    "proof": "function_complexity_transfer E",
+    "module": "Transfer",
+    "intros": "E _ _",
+    "kind": "Corollary",
+    "title": "Function-value complexity for corresponding exact-search sequences",
+    "locations": {
+      "target": "YAND/Statement.lean#L138",
+      "proof": "YAND/Paper/Transfer.lean#L7",
+      "check": "checks/Complete.lean#L180",
+      "claim": "YAND/Paper/TransferClaims.lean#L10"
+    }
+  },
+  {
+    "number": "A.5",
+    "field": "theory_A_5",
+    "type": "∀ (E : Type uE) (F : Type uF) (M : Type uM)\n    [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n    [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F]\n    [TopologicalSpace M] [ChartedSpace E M] [IsManifold 𝓘(ℝ, E) ∞ M],\n    GaussClaim E F M",
+    "proof": "gauss E F M",
+    "module": "Gauss",
+    "intros": "E F M _ _ _ _ _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Gauss Formula for Hypersurfaces",
+    "locations": {
+      "target": "YAND/Statement.lean#L141",
+      "proof": "YAND/Paper/Gauss.lean#L15",
+      "check": "checks/Complete.lean#L186",
+      "claim": "YAND/Paper/GaussClaims.lean#L11"
+    }
+  },
+  {
+    "number": "A.6",
+    "field": "theory_A_6",
+    "type": "∀ (E : Type uE) (F : Type uF) (M : Type uM)\n    [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n    [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F]\n    [TopologicalSpace M] [ChartedSpace E M] [IsManifold 𝓘(ℝ, E) ∞ M],\n    WeingartenClaim E F M",
+    "proof": "weingarten E F M",
+    "module": "Weingarten",
+    "intros": "E F M _ _ _ _ _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Weingarten Formula",
+    "locations": {
+      "target": "YAND/Statement.lean#L147",
+      "proof": "YAND/Paper/Weingarten.lean#L12",
+      "check": "checks/Complete.lean#L195",
+      "claim": "YAND/Paper/WeingartenClaims.lean#L10"
+    }
+  },
+  {
+    "number": "A.10",
+    "field": "theory_A_10",
+    "type": "∀ (ι : Type uI) [Fintype ι] [DecidableEq ι] [Nonempty ι]\n    (M : Type uM) [TopologicalSpace M] [ChartedSpace (ι → ℝ) M]\n    [IsManifold 𝓘(ℝ, ι → ℝ) ∞ M],\n    AffineNormalExistenceClaim ι M",
+    "proof": "affine_normal_exists",
+    "module": "GeometryTheorems",
+    "intros": "ι _ _ _ M _ _ _",
+    "kind": "Theorem",
+    "title": "Existence and Uniqueness of Affine Normal",
+    "locations": {
+      "target": "YAND/Statement.lean#L153",
+      "proof": "YAND/Paper/GeometryTheorems.lean#L12",
+      "check": "checks/Complete.lean#L204",
+      "claim": "YAND/Paper/GeometryClaims.lean#L24"
+    }
+  },
+  {
+    "number": "A.11",
+    "field": "theory_A_11",
+    "type": "∀ (ι : Type uI) [Fintype ι] [DecidableEq ι] [Nonempty ι]\n    (M : Type uM) [TopologicalSpace M] [ChartedSpace (ι → ℝ) M]\n    [IsManifold 𝓘(ℝ, ι → ℝ) ∞ M],\n    AffineDataCovarianceClaim ι M",
+    "proof": "affine_data_covariance",
+    "module": "GeometryTheorems",
+    "intros": "ι _ _ _ M _ _ _",
+    "kind": "Theorem",
+    "title": "Affine Invariance",
+    "locations": {
+      "target": "YAND/Statement.lean#L158",
+      "proof": "YAND/Paper/GeometryTheorems.lean#L31",
+      "check": "checks/Complete.lean#L212",
+      "claim": "YAND/Paper/GeometryClaims.lean#L44"
+    }
+  },
+  {
+    "number": "A.12",
+    "field": "theory_A_12",
+    "type": "∀ (ι : Type uI) (M : Type uM) [Fintype ι] [DecidableEq ι]\n    [TopologicalSpace M] [ChartedSpace (ι → ℝ) M] [IsManifold 𝓘(ℝ, ι → ℝ) ∞ M],\n    EuclideanNormalClaim ι M",
+    "proof": "euclidean_normal ι M",
+    "module": "EuclideanNormal",
+    "intros": "ι M _ _ _ _ _",
+    "kind": "Theorem",
+    "title": "Relation to the Euclidean Normal",
+    "locations": {
+      "target": "YAND/Statement.lean#L163",
+      "proof": "YAND/Paper/EuclideanNormal.lean#L10",
+      "check": "checks/Complete.lean#L220",
+      "claim": "YAND/Paper/EuclideanNormalClaims.lean#L13"
+    }
+  },
+  {
+    "number": "gradientBounds",
+    "field": "gradientBounds",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    GradientBoundsClaim E",
+    "proof": "gradient_bounds E",
+    "module": "GradientBounds",
+    "intros": "E _ _",
+    "kind": "Supporting result",
+    "title": "Gradient bounds on a sublevel set",
+    "locations": {
+      "target": "YAND/Statement.lean#L167",
+      "proof": "YAND/Paper/GradientBounds.lean#L9",
+      "check": "checks/Complete.lean#L227",
+      "claim": "YAND/Paper/Claims.lean#L32"
+    }
+  },
+  {
+    "number": "armijoRunExists",
+    "field": "armijoRunExists",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    ArmijoRunExistenceClaim E",
+    "proof": "armijo_run_exists E",
+    "module": "GlobalArmijo",
+    "intros": "E _ _",
+    "kind": "Supporting result",
+    "title": "Existence of an Armijo run",
+    "locations": {
+      "target": "YAND/Statement.lean#L170",
+      "proof": "YAND/Paper/GlobalArmijo.lean#L18",
+      "check": "checks/Complete.lean#L233",
+      "claim": "YAND/Paper/GlobalClaims.lean#L33"
+    }
+  },
+  {
+    "number": "wolfeRunExists",
+    "field": "wolfeRunExists",
+    "type": "∀ (E : Type uE) [NormedAddCommGroup E] [InnerProductSpace ℝ E],\n    StrongWolfeRunExistenceClaim E",
+    "proof": "strongWolfe_run_exists E",
+    "module": "Wolfe",
+    "intros": "E _ _",
+    "kind": "Supporting result",
+    "title": "Existence of a strong Wolfe run",
+    "locations": {
+      "target": "YAND/Statement.lean#L173",
+      "proof": "YAND/Paper/Wolfe.lean#L35",
+      "check": "checks/Complete.lean#L239",
+      "claim": "YAND/Paper/WolfeClaims.lean#L47"
+    }
+  },
+  {
+    "number": "tangentBound",
+    "field": "tangentBound",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    AnalyticTangentBoundClaim ι E",
+    "proof": "analytic_tangent_bound ι E",
+    "module": "TangentBound",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Supporting result",
+    "title": "Analytic bound on the tangential component",
+    "locations": {
+      "target": "YAND/Statement.lean#L176",
+      "proof": "YAND/Paper/TangentBound.lean#L9",
+      "check": "checks/Complete.lean#L245",
+      "claim": "YAND/Paper/TangentBoundClaims.lean#L10"
+    }
+  },
+  {
+    "number": "localArmijo",
+    "field": "localArmijo",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    LocalUnitArmijoClaim ι E",
+    "proof": "local_unit_armijo ι E",
+    "module": "LocalSearch",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Supporting result",
+    "title": "Local acceptance of a full Armijo step",
+    "locations": {
+      "target": "YAND/Statement.lean#L180",
+      "proof": "YAND/Paper/LocalSearch.lean#L6",
+      "check": "checks/Complete.lean#L252",
+      "claim": "YAND/Paper/LocalSearchClaims.lean#L9"
+    }
+  },
+  {
+    "number": "localWolfe",
+    "field": "localWolfe",
+    "type": "∀ (ι : Type uI) (E : Type uE) [Fintype ι] [DecidableEq ι]\n    [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E],\n    LocalUnitStrongWolfeClaim ι E",
+    "proof": "local_unit_strongWolfe ι E",
+    "module": "LocalSearch",
+    "intros": "ι E _ _ _ _ _",
+    "kind": "Supporting result",
+    "title": "Local acceptance of a full strong Wolfe step",
+    "locations": {
+      "target": "YAND/Statement.lean#L184",
+      "proof": "YAND/Paper/LocalSearch.lean#L12",
+      "check": "checks/Complete.lean#L259",
+      "claim": "YAND/Paper/LocalSearchClaims.lean#L17"
+    }
+  }
+]

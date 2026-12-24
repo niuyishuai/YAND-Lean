@@ -1,0 +1,7 @@
+DifferentialGeometry
+Copyright 2026 The DifferentialGeometry contributors
+
+YAND-Lean includes the attribution above from the upstream NOTICE.
+The remaining entries cover components outside this distribution.
+Full upstream NOTICE:
+https://github.com/qinz1yang/differential-geometry/blob/788efe97894474c032de6dfb1289d515f613d15a/NOTICE
